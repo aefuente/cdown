@@ -1,0 +1,10 @@
+[Unit]
+Description=cdown cleans the downloads directory on startup
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/cdown
+
+[Install]
+WantedBy=default.target
